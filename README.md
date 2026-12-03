@@ -1,5 +1,4 @@
-professional project README
-
+# Autonomous Research AI Agent
 
 An AI-powered research assistant built with Python, LangChain, LangGraph, Groq, and Tavily. It automates the research process by generating research plans, gathering information from web sources, evaluating sources, and producing structured research reports.
 
