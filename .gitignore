@@ -1,0 +1,23 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+
+
+venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+.streamlit/secrets.toml
+.DS_Store
+# Local database
+*.db
+*.sqlite3
+
+# Generated research reports
+research_report*.pdf
+research_report*.md
+
+# macOS
+.DS_Store

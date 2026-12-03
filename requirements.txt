@@ -1,0 +1,11 @@
+
+langchain
+langchain-groq
+langchain-core
+langgraph
+tavily-python
+streamlit
+python-dotenv
+pydantic
+PyMuPDF
+reportlab
